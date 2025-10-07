@@ -1,9 +1,9 @@
 fastapi==0.115.6
 uvicorn==0.25.0
-numpy==1.26.4
+numpy==2.1.1
 python-dotenv==1.0.1
-sentence-transformers==2.2.2
-chromadb==1.1.0
+sentence-transformers==3.0.1
+chromadb
 datasets==4.1.1
 langchain==0.3.27
 langchain-mistralai==0.2.12
